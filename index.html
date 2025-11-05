@@ -1,0 +1,1253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAD MCQ Practice (Part 2)</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            margin: 20px;
+            background-color: #f4f4f4;
+        }
+        .mcq-container {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            padding: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .question {
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #333;
+        }
+        .options label {
+            display: block;
+            margin-bottom: 8px;
+            cursor: pointer;
+        }
+        .options input[type="radio"] {
+            margin-right: 8px;
+        }
+        .explanation {
+            margin-top: 15px;
+            padding: 10px;
+            background-color: #eef;
+            border: 1px solid #cce;
+            border-radius: 4px;
+            font-size: 0.9em;
+            color: #555;
+        }
+        .explanation strong {
+            color: #0056b3;
+        }
+         details > summary {
+            cursor: pointer;
+            color: #007bff;
+            margin-top: 10px;
+        }
+        .citation {
+            font-size: 0.8em;
+            color: #777;
+            margin-left: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Mobile Application Development (MAD) MCQs (31-100)</h1>
+
+    <div class="mcq-container">
+        <p class="question">31. In Kotlin (Tutorial 2), what is the primary constructor used for? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q31" value="a"> To define secondary methods</label>
+            <label><input type="radio" name="q31" value="b"> It is part of the class header and initializes properties <span class="citation"></span></label>
+            <label><input type="radio" name="q31" value="c"> To create objects without parameters</label>
+            <label><input type="radio" name="q31" value="d"> To define interfaces</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) It is part of the class header and initializes properties</strong><br>
+                [cite_start]පැහැදිලි කිරීම: Kotlin වලදී, primary constructor එක class header එකේම කොටසක් වන අතර [cite: 29][cite_start], එය class එකේ properties ආරම්භ කිරීම (initialize) සඳහා යොදා ගැනේ[cite: 30, 32].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">32. What is a `sealed class` in Kotlin used for? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q32" value="a"> To prevent class inheritance completely</label>
+            <label><input type="radio" name="q32" value="b"> To restrict the class hierarchy to a limited set of types <span class="citation"></span></label>
+            <label><input type="radio" name="q32" value="c"> To allow multiple inheritance</label>
+            <label><input type="radio" name="q32" value="d"> To automatically generate getter and setter methods</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) To restrict the class hierarchy to a limited set of types</strong><br>
+                [cite_start]පැහැදිලි කිරීම: `sealed class` එකක් භාවිතා කරන්නේ class hierarchy එක සීමිත උප-පන්ති (subclass) කට්ටලයකට සීමා කිරීමටයි[cite: 110]. මෙය `when` expression සමග භාවිතා කරන විට ඉතා ප්‍රයෝජනවත් වේ.
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">33. In Tutorial 1, what is the key difference between `val` and `var`? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q33" value="a"> `val` is for numbers, `var` is for text</label>
+            <label><input type="radio" name="q33" value="b"> `val` is for global variables, `var` is for local variables</label>
+            <label><input type="radio" name="q33" value="c"> `val` value cannot be changed; `var` value can be changed <span class="citation"></span></label>
+            <label><input type="radio" name="q33" value="d"> `val` is for nullable types, `var` is for non-nullable types</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: c) `val` value cannot be changed; `var` value can be changed</strong><br>
+                [cite_start]පැහැදිලි කිරීම: `val` (value) මගින් ප්‍රකාශිත විචල්‍යයක අගය පසුව වෙනස් කළ නොහැක (immutable)[cite: 3210]. [cite_start]`var` (variable) මගින් ප්‍රකාශිත විචල්‍යයක අගය පසුව වෙනස් කළ හැක (mutable)[cite: 3209].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">34. According to Lecture 3 (UI/UX), what is the 60-30-10 rule used for in UI design? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q34" value="a"> Allocating development time (60% coding, 30% testing, 10% design)</label>
+            <label><input type="radio" name="q34" value="b"> Balancing color proportions (60% Primary, 30% Secondary, 10% Accent) <span class="citation"></span></label>
+            <label><input type="radio" name="q34" value="c"> Defining font sizes (60% body, 30% subtitle, 10% header)</label>
+            <label><input type="radio" name="q34" value="d"> Structuring layout (60% content, 30% padding, 10% navigation)</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) Balancing color proportions (60% Primary, 30% Secondary, 10% Accent)</strong><br>
+                පැහැදිලි කිරීම: දේශන 3 ට අනුව, 60-30-10 රීතිය යනු UI වර්ණ සමතුලිත කිරීමේ ක්‍රමයකි. [cite_start]60% ප්‍රාථමික (Primary) වර්ණය සඳහා ද [cite: 751][cite_start], 30% ද්විතීයික (Secondary) වර්ණය සඳහා ද [cite: 752][cite_start], 10% අවධාරණ (Accent) වර්ණය සඳහා ද (උදා: buttons, highlights) යොදා ගැනේ[cite: 753, 754].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">35. In Lecture 3, why is designing for "Mainstreamers" considered important? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q35" value="a"> They are technology experts who give the best feedback [cite: 600, 601]</label>
+            <label><input type="radio" name="q35" value="b"> They represent the majority of users and prefer simplicity <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q35" value="c"> They are willing adopters who like new features [cite: 604]</label>
+            [cite_start]<label><input type="radio" name="q35" value="d"> They are managers who approve the budget [cite: 527]</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) They represent the majority of users and prefer simplicity</strong><br>
+                [cite_start]පැහැදිලි කිරීම: දේශන 3 ට අනුව, "Mainstreamers" යනු පරිශීලකයන්ගෙන් බහුතරයයි[cite: 610, 639]. [cite_start]ඔවුන් තාක්ෂණය භාවිතා කරන්නේ තම කාර්යය ඉටු කර ගැනීමට පමණක් වන අතර [cite: 611][cite_start], සංකීර්ණත්වයට අකමැති වේ[cite: 641]. එබැවින් පුළුල් ජනප්‍රියත්වයක් සඳහා ඔවුන් ඉලක්ක කර නිර්මාණය කිරීම වැදගත් වේ.
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">36. What is the purpose of the `dimens.xml` file as described in Tutorial 3? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q36" value="a"> To store string resources [cite: 4797]</label>
+            [cite_start]<label><input type="radio" name="q36" value="b"> To store color resources [cite: 4824]</label>
+            <label><input type="radio" name="q36" value="c"> To maintain and reuse dimension values (e.g., margins, text sizes) <span class="citation"></span></label>
+            <label><input type="radio" name="q36" value="d"> To define different screen densities</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: c) To maintain and reuse dimension values (e.g., margins, text sizes)</strong><br>
+                [cite_start]පැහැදිලි කිරීම: `dimens.xml` ගොනුව (පෙරනිමියෙන් නොමැති අතර, අතින් සෑදිය යුතුය [cite: 4856]) භාවිතා කරන්නේ `16dp` වැනි dimension අගයන් එක තැනක පවත්වා ගැනීමටයි. [cite_start]මෙය නිර්මාණ ක්‍රියාවලිය පහසු කරන අතර [cite: 4857][cite_start], වෙනස්කම් කිරීමේදී ගොනු කිහිපයක වෙනස් කිරීම් සිදු කිරීම වළක්වයි[cite: 4858].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">37. In Tutorial 4, what is the function of the `Calculator` class created in the `models` package? <span class="citation"></span></sarcasm>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q37" value="a"> To display the calculator UI [cite: 4379]</label>
+            <label><input type="radio" name="q37" value="b"> To handle button click events directly</label>
+            <label><input type="radio" name="q37" value="c"> To hold the business logic for calculations (add, subtract, etc.) <span class="citation"></span></label>
+            <label><input type="radio" name="q37" value="d"> To store the calculation history in a database</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: c) To hold the business logic for calculations (add, subtract, etc.)</strong><br>
+                [cite_start]පැහැදිලි කිරීම: Tutorial 4 හි, `Calculator` class එක නිර්මාණය කරන්නේ ගණනය කිරීම්වල business logic එක (එකතු කිරීම [cite: 4472][cite_start], අඩු කිරීම [cite: 4473][cite_start], බෙදීම [cite: 4474][cite_start], ගුණ කිරීම [cite: 4475]) UI එකෙන් වෙන්කර තබා ගැනීමටයි.
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">38. In Tutorial 5 (Form Validation), a `sealed class ValidationResult` is created. What is the purpose of this class? <span class="citation"></span></sarcasm>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q38" value="a"> To store the user's input data [cite: 5378]</label>
+            <label><input type="radio" name="q38" value="b"> To represent the different states of a validation (Empty, Invalid, Valid) <span class="citation"></span></label>
+            <label><input type="radio" name="q38" value="c"> To create the UI for the form</label>
+            [cite_start]<label><input type="radio" name="q38" value="d"> To display error messages directly on the screen [cite: 5424]</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) To represent the different states of a validation (Empty, Invalid, Valid)</strong><br>
+                [cite_start]පැහැදිලි කිරීම: `ValidationResult` නම් `sealed class` එක නිර්මාණය කර ඇත්තේ validation එකක විවිධ ප්‍රතිඵල (states) නිරූපණය කිරීමටයි: `Empty` (හිස් බව [cite: 5376][cite_start]), `Invalid` (අවලංගු බව [cite: 5376][cite_start]), සහ `Valid` (නිවැරදි බව [cite: 5376]).
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">39. What is the purpose of the `android:entries` attribute in a Spinner, as used in Tutorial 5? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q39" value="a"> To set the default selected item</label>
+            <label><input type="radio" name="q39" value="b"> To link the Spinner to a Kotlin function</label>
+            <label><input type="radio" name="q39" value="c"> To populate the Spinner's dropdown list from a string array resource <span class="citation"></span></label>
+            <label><input type="radio" name="q39" value="d"> To set the height and width of the Spinner</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: c) To populate the Spinner's dropdown list from a string array resource</strong><br>
+                පැහැදිලි කිරීම: Tutorial 5 හි, Spinner එකක් (dropdown මෙනුවක්) සඳහා දත්ත ලැයිස්තුවක් සැපයීමට `android:entries` attribute එක භාවිතා කරයි. [cite_start]මෙය `strings.xml` හි අර්ථ දක්වා ඇති `string-array` එකකට යොමු කෙරේ[cite: 5361, 5368, 5372].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">40. In Android, what is the `AndroidManifest.xml` file primarily used for? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q40" value="a"> To define all string resources</label>
+            <label><input type="radio" name="q40" value="b"> To describe the nature of the application and its components <span class="citation"></span></label>
+            <label><input type="radio" name="q40" value="c"> To write Kotlin code for activities</label>
+            <label><input type="radio" name="q40" value="d"> To design the user interface layouts</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) To describe the nature of the application and its components</strong><br>
+                [cite_start]පැහැදිලි කිරීම: `AndroidManifest.xml` ගොනුව යෙදුමේ ස්වභාවය සහ එහි එක් එක් components (Activities, Services, etc.) විස්තර කරයි[cite: 2074]. [cite_start]යෙදුමේ permissions, කුමන Activity එකක් launcher එකෙන් ආරම්භ විය යුතුද වැනි අත්‍යවශ්‍ය තොරතුරු මෙහි අඩංගු වේ[cite: 3024, 3051].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">41. What is an `Activity` in Android? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q41" value="a"> A background process that runs indefinitely [cite: 3792]</label>
+            [cite_start]<label><input type="radio" name="q41" value="b"> A component that manages data sharing [cite: 3796]</label>
+            <label><input type="radio" name="q41" value="c"> A single screen with a user interface <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q41" value="d"> A component that responds to system messages [cite: 3794]</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: c) A single screen with a user interface</strong><br>
+                [cite_start]පැහැදිලි කිරීම: `Activity` යනු Android යෙදුමක එක් තිරයක් (one screen) නියෝජනය කරන, පරිශීලක අතුරුමුහුණතක් (GUI) සහිත component එකකි[cite: 2117, 2118, 3790]. පරිශීලකයා සමග අන්තර්ක්‍රියා කිරීම මෙහි මූලික කාර්යයයි.
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">42. Which Activity lifecycle method is called when the activity becomes visible to the user? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q42" value="a"> onCreate() [cite: 2154]</label>
+            [cite_start]<label><input type="radio" name="q42" value="b"> onStart() [cite: 2155]</label>
+            [cite_start]<label><input type="radio" name="q42" value="c"> onResume() [cite: 2156]</label>
+            [cite_start]<label><input type="radio" name="q42" value="d"> onStop() [cite: 2158]</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) onStart()</strong><br>
+                [cite_start]පැහැදිලි කිරීම: `onStart()` method එක call වන්නේ activity එක පරිශීලකයාට දෘශ්‍යමාන (visible) වන විටය[cite: 2155]. [cite_start]`onResume()` call වන්නේ ඉන් පසුව, activity එක පරිශීලකයා සමග අන්තර්ක්‍රියා කිරීමට (interact) සූදානම් වූ විටය[cite: 2156].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">43. What is the difference between a Started Service and a Bound Service? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q43" value="a"> Started Service runs on the main thread, Bound Service runs on a background thread.</label>
+            <label><input type="radio" name="q43" value="b"> Started Service is for short tasks, Bound Service is for long tasks.</label>
+            <label><input type="radio" name="q43" value="c"> Started Service runs indefinitely until stopped; Bound Service provides a client-server interface <span class="citation"></span></label>
+            <label><input type="radio" name="q43" value="d"> Started Service requires a UI, Bound Service does not.</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: c) Started Service runs indefinitely until stopped; Bound Service provides a client-server interface</strong><br>
+                [cite_start]පැහැදිලි කිරීම: `Started Service` එකක් `startService()` මගින් ආරම්භ කරන අතර, එය app එක close කළත් පසුබිමේ දින නියමයක් නොමැතිව ක්‍රියාත්මක වේ (එය stop කරන තුරු)[cite: 3885]. [cite_start]`Bound Service` එකක් `bindService()` මගින් component එකකට (Activity වැනි) bind වන අතර, එය client-server අතුරුමුහුණතක් (interface) සපයයි[cite: 3886].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">44. In Tutorial 10, what action string is used in `onStartCommand` to play the music track? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q44" value="a"> "ACTION_PLAY" <span class="citation"></span></label>
+            <label><input type="radio" name="q44" value="b"> "ACTION_PAUSE" <span class="citation"></span></label>
+            <label><input type="radio" name="q44" value="c"> "ACTION_SKIP" <span class="citation"></span></label>
+            <label><input type="radio" name="q44" value="d"> "ACTION_STOP" <span class="citation"></span></label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: a) "ACTION_PLAY"</strong><br>
+                [cite_start]පැහැදිලි කිරීම: `MusicPlayerService` (Tutorial 10) හි, `onStartCommand` method එක තුළ `Intent` එකේ action එක "ACTION_PLAY" වන විට `playTrack()` function එක call කිරීමට සකසා ඇත[cite: 5224, 5226].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">45. What does the `Intent.ACTION_DIAL` implicit intent do? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q45" value="a"> It directly makes a phone call.</label>
+            <label><input type="radio" name="q45" value="b"> It opens the dialer application with a number populated <span class="citation"></span></label>
+            <label><input type="radio" name="q45" value="c"> It opens the contacts list.</label>
+            [cite_start]<label><input type="radio" name="q45" value="d"> It sends an SMS message[cite: 3088].</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) It opens the dialer application with a number populated</strong><br>
+                පැහැදිලි කිරීම: `ACTION_DIAL` යනු implicit intent action එකකි. [cite_start]එය දුරකථන අංකයක් ද සමග dialer යෙදුම (phone app) විවෘත කරයි[cite: 3072, 3076], නමුත් පරිශීලකයා call button එක එබීමෙන් තොරව ඇමතුම ස්වයංක්‍රීයව ගන්නේ නැත.
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">46. In Tutorial 8, what is `registerForActivityResult` used for? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q46" value="a"> To register a Broadcast Receiver.</label>
+            <label><input type="radio" name="q46" value="b"> To start another app and get a result back (e.g., a photo from the camera) <span class="citation"></span></label>
+            <label><input type="radio" name="q46" value="c"> To register the app with Firebase.</label>
+            <label><input type="radio" name="q46" value="d"> To validate user registration data.</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) To start another app and get a result back (e.g., a photo from the camera)</strong><br>
+                [cite_start]පැහැදිලි කිරීම: Tutorial 8 හි, `registerForActivityResult` භාවිතා කරන්නේ `MediaStore.ACTION_IMAGE_CAPTURE` intent එක [cite: 3158] [cite_start]මගින් camera app එක launch කිරීමට සහ [cite: 3159][cite_start], එම app එකෙන් ලැබෙන ප්‍රතිඵලය (ගනු ලැබූ ඡායාරූපය) නැවත ලබා ගැනීමටයි[cite: 3145, 3148, 3150].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">47. What is a `BroadcastReceiver` used for in Android? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q47" value="a"> To play background music[cite: 3792].</label>
+            <label><input type="radio" name="q47" value="b"> To respond to system-wide broadcast messages (e.g., low battery) <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q47" value="c"> To display a user interface[cite: 3790].</label>
+            [cite_start]<label><input type="radio" name="q47" value="d"> To share data between apps[cite: 3796].</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) To respond to system-wide broadcast messages (e.g., low battery)</strong><br>
+                [cite_start]පැහැදිලි කිරීම: `BroadcastReceiver` යනු පද්ධතිය පුරා විකාශනය වන පණිවිඩ (system-wide broadcast messages) වලට ප්‍රතිචාර දැක්වීමට යෙදුමකට ඉඩ සලසන component එකකි[cite: 3794]. [cite_start]උදාහරණ ලෙස "low battery" warning [cite: 3795] [cite_start]හෝ "network connection change" [cite: 3795] දැක්විය හැක.
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">48. Which Android component is designed to display large data sets efficiently by recycling views? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q48" value="a"> ListView</label>
+            <label><input type="radio" name="q48" value="b"> RecyclerView <span class="citation"></span></label>
+            <label><input type="radio" name="q48" value="c"> ScrollView</label>
+            <label><input type="radio" name="q48" value="d"> FrameLayout</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) RecyclerView</strong><br>
+                [cite_start]පැහැදිලි කිරීම: `RecyclerView` යනු විශාල දත්ත කට්ටල (large data sets) හෝ නිතර වෙනස් වන දත්ත [cite: 343] කාර්යක්ෂමව පෙන්වීම සඳහා නිර්මාණය කර ඇති UI component එකකි. [cite_start]එය තිරයෙන් ඉවත් වන layout items නැවත භාවිතා කිරීම (recycling) මගින් performance optimize කරයි[cite: 343].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">49. In RecyclerView (Tutorial 6), what is the role of the `ViewHolder`? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q49" value="a"> To provide the entire data list to the adapter[cite: 346].</label>
+            [cite_start]<label><input type="radio" name="q49" value="b"> To decide the layout (Linear vs. Grid)[cite: 347].</label>
+            <label><input type="radio" name="q49" value="c"> To hold the references to the UI components (e.g., TextView, Button) within each item layout <span class="citation"></span></label>
+            <label><input type="radio" name="q49" value="d"> To handle database transactions.</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: c) To hold the references to the UI components (e.g., TextView, Button) within each item layout</strong><br>
+                [cite_start]පැහැදිලි කිරීම: `ViewHolder` එක මගින් එක් එක් item layout එක තුළ ඇති UI components (TextViews, Buttons, ImageViews වැනි) සඳහා references රඳවා තබා ගනී[cite: 346, 408]. `findViewById()` නිතර call කිරීම වැළැක්වීම මගින් performance වැඩි දියුණු කිරීමට මෙය උපකාරී වේ.
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">50. How do you set a `RecyclerView` to display items in a grid format, according to Tutorial 6? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q50" value="a"> `rvList.layoutManager = LinearLayoutManager(this)` [cite: 468]</label>
+            <label><input type="radio" name="q50" value="b"> `rvList.layoutManager = StaggeredLayoutManager(2, ...)`</label>
+            <label><input type="radio" name="q50" value="c"> `rvList.layoutManager = GridLayoutManager(this, 2, ...)` <span class="citation"></span></label>
+            <label><input type="radio" name="q50" value="d"> `rvList.adapter = GridLayoutAdapter(...)`</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: c) `rvList.layoutManager = GridLayoutManager(this, 2, ...)`</strong><br>
+                [cite_start]පැහැදිලි කිරීම: Tutorial 6 හි පෙන්වා දෙන පරිදි, `RecyclerView` එකක අයිතම grid එකක් ලෙස (උදා: තීරු 2 කින්) පෙන්වීමට `GridLayoutManager` භාවිතා කරයි[cite: 481, 483]. [cite_start]`LinearLayoutManager` මගින් සිරස් හෝ තිරස් ලැයිස්තු නිර්මාණය කරයි[cite: 468, 478].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">51. What is a key advantage of using Fragments, as described in Tutorial 7? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q51" value="a"> They run on a separate thread automatically.</label>
+            <label><input type="radio" name="q51" value="b"> They are more secure than Activities.</label>
+            <label><input type="radio" name="q51" value="c"> Reusability (using the same fragment in multiple activities) <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q51" value="d"> They do not have a lifecycle[cite: 1203].</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: c) Reusability (using the same fragment in multiple activities)</strong><br>
+                පැහැදිලි කිරීම: Fragments භාවිතා කිරීමේ එක් ප්‍රධාන වාසියක් වන්නේ නැවත භාවිතා කිරීමේ හැකියාවයි (Reusability). [cite_start]එකම fragment එක විවිධ activities තුළ නැවත භාවිතා කළ හැකිය[cite: 1205]. [cite_start]තවද, විවිධ තිර ප්‍රමාණ (උදා: phones vs tablets) සඳහා UI එක අනුවර්තනය (Adaptability) කිරීමටද මෙය උපකාරී වේ[cite: 1206].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">52. In Tutorial 7, how is communication implemented between the `SettingsFragment` and the `HomeFragment`? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q52" value="a"> Using a shared `ViewModel` <span class="citation"></span></label>
+            <label><input type="radio" name="q52" value="b"> Using Explicit Intents</label>
+            <label><input type="radio" name="q52" value="c"> Using a static variable in the Activity</label>
+            <label><input type="radio" name="q52" value="d"> Using a BroadcastReceiver</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: a) Using a shared `ViewModel`</strong><br>
+                [cite_start]පැහැදිලි කිරීම: Tutorial 7 හි, `SettingsFragment` (වර්ණය set කරන) සහ `HomeFragment` (වර්ණය observe කරන) අතර සන්නිවේදනය සඳහා `FragmentViewModel` නමින් [cite: 1423] `ViewModel` එකක් නිර්මාණය කරයි. [cite_start]`SettingsFragment` එක `ViewModelProvider` හරහා [cite: 1435] [cite_start]`ViewModel` එකේ `setBackground()` [cite: 1437] [cite_start]call කරන අතර, `HomeFragment` එක එම `ViewModel` එකේ `backgroundColor.observe()` [cite: 1455] මගින් එම වෙනස observe කරයි.
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">53. What is the purpose of the `supportFragmentManager.beginTransaction().replace(...)` method? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q53" value="a"> To add a new fragment on top of the existing one.</label>
+            <label><input type="radio" name="q53" value="b"> To replace an existing fragment in a container with a new one <span class="citation"></span></label>
+            <label><input type="radio" name="q53" value="c"> To delete all fragments from the manager.</label>
+            <label><input type="radio" name="q53" value="d"> To start a new activity.</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) To replace an existing fragment in a container with a new one</strong><br>
+                [cite_start]පැහැදිලි කිරීම: `replace()` method එක මගින් නිශ්චිත container ID එකක් තුළ (උදා: `R.id.fragmentContainer`) [cite: 1354] දැනට පවතින fragment එක ඉවත් කර, ඒ වෙනුවට නව fragment එකක් ආදේශ කරයි. [cite_start]`add()` method එක මගින් [cite: 1353] පවතින එක මතට නව fragment එකක් එක් කරයි.
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">54. In Tutorial 8, what is the consequence of rotating the screen *without* using a `ViewModel` in the counter app? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q54" value="a"> The app crashes.</label>
+            <label><input type="radio" name="q54" value="b"> The count value resets to 0 <span class="citation"></span></label>
+            <label><input type="radio" name="q54" value="c"> The count value doubles.</label>
+            <label><input type="radio" name="q54" value="d"> The button becomes disabled.</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) The count value resets to 0</strong><br>
+                පැහැදිලි කිරීම: Screen rotation යනු configuration change එකකි. [cite_start]`ViewModel` එකක් භාවිතා නොකළ විට [cite: 2948][cite_start], Activity එක නැවත නිර්මාණය (recreate) වන අතර, `count` විචල්‍යය එහි ආරම්භක අගය වන 0 ට reset වේ[cite: 2948, 2961]. [cite_start]`ViewModel` එක configuration changes හරහා දත්ත රඳවා තබා ගනී[cite: 2923].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">55. How does the `MainActivity` in Tutorial 8 observe changes to the count value from the `MainActivityData` ViewModel? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q55" value="a"> By using `viewModel.count.observe(this) { ... }` <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q55" value="b"> By calling `viewModel.increment()` repeatedly [cite: 2980]</label>
+            [cite_start]<label><input type="radio" name="q55" value="c"> By checking `viewModel.count.value` in a loop [cite: 2978]</label>
+            <label><input type="radio" name="q55" value="d"> By using a BroadcastReceiver</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: a) By using `viewModel.count.observe(this) { ... }`</strong><br>
+                [cite_start]පැහැදිලි කිරීම: `ViewModel` එක `LiveData` (හෝ `MutableLiveData`) [cite: 2966] භාවිතා කරයි. [cite_start]Activity එක `viewModel.count.observe(this)` [cite: 2981] මගින් එම LiveData එක subscribe (observe) කරයි. [cite_start]`increment()` [cite: 2980] [cite_start]මගින් `LiveData` එකේ අගය වෙනස් වූ විට [cite: 2969][cite_start], observer එක ස්වයංක්‍රීයව ක්‍රියාත්මක වී UI එක (TextView) update කරයි[cite: 2983].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">56. What are the two main types of data persistence techniques discussed in Lecture 6? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q56" value="a"> Internal Storage and External Storage <span class="citation"></span></label>
+            <label><input type="radio" name="q56" value="b"> Shared Preferences and SQLite Databases <span class="citation"></span></label>
+            <label><input type="radio" name="q56" value="c"> Firebase and Cloud Storage <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q56" value="d"> All of the above are discussed [cite: 2220, 2221, 2222, 2223, 2225]</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: d) All of the above are discussed</strong><br>
+                පැහැදිලි කිරීම: දේශන 6 මගින් Android වල දත්ත සුරැකීමේ (data persistence) ක්‍රම කිහිපයක් සාකච්ඡා කරයි. [cite_start]ඒවා නම්: Shared Preferences [cite: 2220][cite_start], Internal Storage [cite: 2221][cite_start], External Storage [cite: 2222][cite_start], SQLite Databases [cite: 2223][cite_start], සහ Cloud Storage[cite: 2225].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">57. For which type of data is `Internal Storage` most suitable, according to Lecture 6? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q57" value="a"> Large public files to be shared with other apps [cite: 2286, 2287]</label>
+            [cite_start]<label><input type="radio" name="q57" value="b"> Small key-value pairs like settings [cite: 2232]</label>
+            <label><input type="radio" name="q57" value="c"> Sensitive data that should not be accessible to other apps <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q57" value="d"> Structured data requiring SQL queries [cite: 2309]</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: c) Sensitive data that should not be accessible to other apps</strong><br>
+                [cite_start]පැහැදිලි කිරීම: `Internal Storage` යනු උපාංගයේ memory එකේ ඇති private data ගබඩා කිරීමටයි[cite: 2256]. [cite_start]වෙනත් යෙදුම් වලට ප්‍රවේශ විය නොහැකි සංවේදී දත්ත (sensitive data) ගබඩා කිරීම සඳහා මෙය සුදුසු වේ[cite: 2257]. [cite_start]යෙදුම uninstall කළ විට මෙම ගොනු ඉවත් වේ[cite: 2259].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">58. In Room (Tutorial 9), which annotation is used to define a data class as a database table? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q58" value="a"> @Database [cite: 4256]</label>
+            [cite_start]<label><input type="radio" name="q58" value="b"> @Dao [cite: 4246]</label>
+            [cite_start]<label><input type="radio" name="q58" value="c"> @Query [cite: 4252]</label>
+            <label><input type="radio" name="q58" value="d"> @Entity <span class="citation"></span></label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: d) @Entity</strong><br>
+                [cite_start]පැහැදිලි කිරීම: Room වලදී, data class එකක් දත්ත සමුදා වගුවක් (table) ලෙස නියෝජනය කිරීමට `@Entity` annotation එක භාවිතා කරයි[cite: 4237]. `@Database` මගින් database class එක ද, `@Dao` මගින් Data Access Object interface එක ද අර්ථ දක්වයි.
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">59. In the `TodoDao` interface (Tutorial 9), which annotation is used to fetch all items from the `Todo` table? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q59" value="a"> @Insert [cite: 4248]</label>
+            [cite_start]<label><input type="radio" name="q59" value="b"> @Delete [cite: 4250]</label>
+            <label><input type="radio" name="q59" value="c"> @Query("SELECT * FROM Todo") <span class="citation"></span></label>
+            <label><input type="radio" name="q59" value="d"> @Update</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: c) @Query("SELECT * FROM Todo")</strong><br>
+                [cite_start]පැහැදිලි කිරීම: `TodoDao` interface එකේ, `Todo` table එකෙන් සියලුම අයිතම ලබා ගැනීම සඳහා `@Query` annotation එක සමග "SELECT * FROM Todo" SQL query එක භාවිතා කර ඇත[cite: 4252, 4253].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">60. What is the purpose of the `TodoRepository` class in Tutorial 9? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q60" value="a"> To hold UI-related data like a ViewModel [cite: 4280]</label>
+            [cite_start]<label><input type="radio" name="q60" value="b"> To define the database structure [cite: 4256]</label>
+            <label><input type="radio" name="q60" value="c"> To act as a mediator between the ViewModel and the DAO (database) <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q60" value="d"> To create the RecyclerView Adapter [cite: 4288]</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: c) To act as a mediator between the ViewModel and the DAO (database)</strong><br>
+                [cite_start]පැහැදිලි කිරීම: `TodoRepository` class එක [cite: 4273] [cite_start]නිර්මාණය කර ඇත්තේ දත්ත මූලාශ්‍රය (මෙහිදී `TodoDatabase` [cite: 4276][cite_start]) සහ `ViewModel` එක [cite: 4290] අතර අතරමැදියෙකු ලෙස ක්‍රියා කිරීමටයි. [cite_start]එය `DAO` හි functions (insert, delete, getAll) call කරයි[cite: 4277, 4278].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">61. In Tutorial 9, which Coroutine Dispatcher is used to perform database operations like `repository.delete()`? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q61" value="a"> Dispatchers.Main [cite: 4313]</label>
+            <label><input type="radio" name="q61" value="b"> Dispatchers.IO <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q61" value="c"> Dispatchers.Default [cite: 4147]</label>
+            [cite_start]<label><input type="radio" name="q61" value="d"> Dispatchers.Unconfined [cite: 4151]</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) Dispatchers.IO</strong><br>
+                [cite_start]පැහැදිලි කිරීම: `CoroutineScope(Dispatchers.IO).launch { ... }` [cite: 4310] ලෙස `Dispatchers.IO` භාවිතා කර ඇත. [cite_start]දත්ත සමුදා (database) හෝ network වැනි I/O-බැඳි (IO-bound) කාර්යයන් සඳහා `Dispatchers.IO` භාවිතා කිරීම නිර්දේශ කෙරේ[cite: 4148], මන්ද එය main (UI) thread එක block කිරීම වළක්වයි.
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">62. What does `runBlocking` do in Kotlin Coroutines, as seen in Tutorial 9? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q62" value="a"> It starts a new coroutine without blocking the current thread.</label>
+            <label><input type="radio" name="q62" value="b"> It blocks the current thread until the coroutine inside it completes <span class="citation"></span></label>
+            <label><input type="radio" name="q62" value="c"> It switches the coroutine to the Main dispatcher.</label>
+            <label><input type="radio" name="q62" value="d"> It cancels the coroutine immediately.</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) It blocks the current thread until the coroutine inside it completes</strong><br>
+                [cite_start]පැහැදිලි කිරීම: Tutorial 9 හි button click event එක තුළ `runBlocking` [cite: 4132] භාවිතා කර ඇත. [cite_start]`runBlocking` මගින් එය call කළ thread එක (මෙහිදී Main thread එක) block කර, එය තුළ ඇති coroutine එක (උදා: `delay(3000)` [cite: 4132]) අවසන් වන තුරු නතර කර තබයි. මෙය UI thread එකේදී භාවිතා කිරීම නිර්දේශ නොකරයි, මන්ද එය යෙදුම 'Not Responding' තත්ත්වයට පත් කරයි.
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">63. In Tutorial 9, what is `withContext(Dispatchers.Main)` used for after a background task? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q63" value="a"> To perform another background calculation.</label>
+            <label><input type="radio" name="q63" value="b"> To switch back to the Main (UI) thread to update the UI (e.g., update ViewModel) <span class="citation"></span></label>
+            <label><input type="radio" name="q63" value="c"> To stop the coroutine.</label>
+            [cite_start]<label><input type="radio" name="q63" value="d"> To write data to the database[cite: 4311].</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) To switch back to the Main (UI) thread to update the UI (e.g., update ViewModel)</strong><br>
+                [cite_start]පැහැදිලි කිරීම: `Dispatchers.IO` [cite: 4310] වැනි background thread එකක සිට UI එක (හෝ `ViewModel` හි `LiveData`) update කළ නොහැක. [cite_start]`withContext(Dispatchers.Main)` [cite: 4313] [cite_start](හෝ `runOnUiThread` [cite: 4365][cite_start]) භාවිතා කරන්නේ background කාර්යය අවසන් වූ පසු නැවත Main thread එකට මාරු වී, `viewModel.setData(data)` [cite: 4314, 4367] වැනි UI-safe operations සිදු කිරීමටයි.
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">64. Which sensor category includes sensors for measuring ambient air temperature and pressure? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q64" value="a"> Motion sensors [cite: 1494]</label>
+            <label><input type="radio" name="q64" value="b"> Environmental sensors <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q64" value="c"> Position sensors [cite: 1500]</label>
+            [cite_start]<label><input type="radio" name="q64" value="d"> Virtual sensors [cite: 1513]</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) Environmental sensors</strong><br>
+                [cite_start]පැහැදිලි කිරීම: දේශන 7 ට අනුව, පාරිසරික සංවේදක (Environmental sensors) මගින් පරිසරයේ විවිධ පරාමිතීන් (උදා: පරිසර උෂ්ණත්වය, පීඩනය, ආලෝකය, ආර්ද්‍රතාවය) මනිනු ලබයි[cite: 1497, 1498].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">65. What is the difference between Hardware-based sensors and Software-based sensors? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q65" value="a"> Hardware sensors are more accurate than software sensors.</label>
+            <label><input type="radio" name="q65" value="b"> Hardware sensors are physical components; Software sensors derive data from hardware sensors <span class="citation"></span></label>
+            <label><input type="radio" name="q65" value="c"> Only hardware sensors can be accessed via `SensorManager`.</label>
+            [cite_start]<label><input type="radio" name="q65" value="d"> Software sensors are only used for motion[cite: 1494].</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) Hardware sensors are physical components; Software sensors derive data from hardware sensors</strong><br>
+                [cite_start]පැහැදිලි කිරීම: Hardware-based sensors යනු උපාංගයේ ඇති භෞතික සංරචක වේ[cite: 1509]. [cite_start]Software-based (virtual/synthetic) sensors යනු hardware-based sensor එකකින් හෝ කිහිපයකින් දත්ත ලබාගෙන, ඒවා සැකසීමෙන් නව දත්තයක් ජනනය කරන සංවේදක වේ (උදා: gravity sensor)[cite: 1511, 1512, 1514].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">66. Which class provides access to media files (images, videos, audio) on the device's media library? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q66" value="a"> MediaPlayer [cite: 1696]</label>
+            [cite_start]<label><input type="radio" name="q66" value="b"> ExoPlayer [cite: 1704]</label>
+            <label><input type="radio" name="q66" value="c"> MediaStore <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q66" value="d"> ImageView [cite: 1729]</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: c) MediaStore</strong><br>
+                [cite_start]පැහැදිලි කිරීම: `MediaStore` යනු content provider එකක් වන අතර, එය උපාංගයේ ඇති media files (images, videos, audio) සඳහා ප්‍රවේශය ලබා දෙයි[cite: 1722]. [cite_start]එය media metadata (title, artist, etc.) query කිරීමට ඉඩ සලසයි[cite: 1723].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">67. What is "Downsampling" used for when handling images in Android? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q67" value="a"> To compress the image file size (e.g., WebP) [cite: 1768]</label>
+            [cite_start]<label><input type="radio" name="q67" value="b"> To store images in memory (caching) [cite: 1762]</label>
+            <label><input type="radio" name="q67" value="c"> To reduce the image resolution (pixel dimensions) to save memory <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q67" value="d"> To load images from the network [cite: 1741]</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: c) To reduce the image resolution (pixel dimensions) to save memory</strong><br>
+                [cite_start]පැහැදිලි කිරීම: Downsampling යනු රූපයක් load කිරීමේදී එහි resolution එක (pixel ගණන) අඩු කිරීමයි[cite: 1765]. [cite_start]`BitmapFactory.Options` හි `inSampleSize` වැනි දේ භාවිතා කර [cite: 1766] මෙය සිදු කරයි. මගින් memory භාවිතය අඩු කර performance වැඩි දියුණු කර ගත හැක.
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">68. What are "Large Tests" in the testing pyramid? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q68" value="a"> Unit tests for large classes [cite: 3669]</label>
+            <label><input type="radio" name="q68" value="b"> Tests that validate end-to-end workflows (e.g., UI tests) <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q68" value="c"> Integration tests for multiple modules [cite: 3693]</label>
+            <label><input type="radio" name="q68" value="d"> Tests that run very quickly.</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) Tests that validate end-to-end workflows (e.g., UI tests)</strong><br>
+                [cite_start]පැහැදිලි කිරීම: දේශන 8 ට අනුව, Large Tests (UI Tests [cite: 3661][cite_start]) යනු යෙදුමේ modules කිහිපයක් හරහා දිවෙන සම්පූර්ණ පරිශීලක ක්‍රියාදාම (end-to-end workflows) වලංගු කරන test වේ[cite: 3704]. [cite_start]මේවා test pyramid හි ඉහළම, කුඩාම (10% [cite: 3665]) කොටස වේ.
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">69. What is the difference between "Local Unit Tests" and "Instrumented Unit Tests"? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q69" value="a"> Local tests are for Kotlin, Instrumented tests are for Java.</label>
+            <label><input type="radio" name="q69" value="b"> Local tests run on the JVM; Instrumented tests run on a real device or emulator <span class="citation"></span></label>
+            <label><input type="radio" name="q69" value="c"> Local tests use Espresso, Instrumented tests use JUnit.</label>
+            <label><input type="radio" name="q69" value="d"> Local tests are large tests, Instrumented tests are small tests.</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) Local tests run on the JVM; Instrumented tests run on a real device or emulator</strong><br>
+                [cite_start]පැහැදිලි කිරීම: Local Unit Tests ( `test` folder [cite: 3716]) යනු development machine එකේ JVM (Java Virtual Machine) මත ක්‍රියාත්මක වන tests වේ. [cite_start]Instrumented Unit Tests ( `androidTest` folder [cite: 3714][cite_start]) යනු සැබෑ Android උපාංගයක හෝ emulator එකක ක්‍රියාත්මක වන tests වේ[cite: 3681, 3714].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">70. In JUnit 4, which annotation is used to run a method *before* each test method? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q70" value="a"> @BeforeClass [cite: 3721]</label>
+            [cite_start]<label><input type="radio" name="q70" value="b"> @Test [cite: 3721]</label>
+            [cite_start]<label><input type="radio" name="q70" value="c"> @After [cite: 3721]</label>
+            <label><input type="radio" name="q70" value="d"> @Before <span class="citation"></span></label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: d) @Before</strong><br>
+                පැහැදිලි කිරීම: `@Before` annotation එක යොදාගත් method එක, එක් එක් `@Test` method එක ක්‍රියාත්මක වීමට *පෙර* ක්‍රියාත්මක වේ. [cite_start]මෙය test environment එක සකස් කිරීමට (prepare) යොදා ගැනේ[cite: 3721]. [cite_start]`@BeforeClass` යනු සියලුම test වලට පෙර එක් වරක් පමණක් ක්‍රියාත්මක වන්නකි[cite: 3721].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">71. What does the `assertEquals([message,] expected, actual)` method do in JUnit? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q71" value="a"> Checks that two objects refer to the same object[cite: 3741].</label>
+            [cite_start]<label><input type="radio" name="q71" value="b"> Checks that a condition is true[cite: 3735].</label>
+            <label><input type="radio" name="q71" value="c"> Tests that two values are the same <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q71" value="d"> Checks that an object is not null[cite: 3741].</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: c) Tests that two values are the same</strong><br>
+                [cite_start]පැහැදිලි කිරීම: `assertEquals()` assertion method එක මගින් 'expected' (බලාපොරොත්තු වන) අගය සහ 'actual' (සැබවින්ම ලැබුණු) අගය සමාන දැයි පරීක්ෂා කරයි[cite: 3735]. [cite_start]Tutorial 11 හි `assertEquals(9, calculations.addition())` [cite: 215] ලෙස මෙය භාවිතා කර ඇත.
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">72. In Tutorial 11, which Espresso command is used to simulate a click on a button? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q72" value="a"> `onView(withId(...)).check(matches(...))` [cite: 300]</label>
+            <label><input type="radio" name="q72" value="b"> `onView(withId(...)).perform(click())` <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q72" value="c"> `ActivityScenarioRule(...)` [cite: 288]</label>
+            [cite_start]<label><input type="radio" name="q72" value="d"> `assertEquals(...)` [cite: 286]</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) `onView(withId(...)).perform(click())`</strong><br>
+                පැහැදිලි කිරීම: Espresso UI test වලදී, view එකක් (`onView`) සොයාගෙන, ඒ මත යම් ක්‍රියාවක් (action) සිදු කිරීමට `.perform()` භාවිතා කරයි. [cite_start]Click කිරීමේ ක්‍රියාව `click()` මගින් සිදු කෙරේ[cite: 299].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">73. What is the purpose of the `@Rule` annotation in the `ExampleInstrumentedTest` (Tutorial 11)? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q73" value="a"> To define the test method[cite: 297].</label>
+            [cite_start]<label><input type="radio" name="q73" value="b"> To set up the test environment before the test[cite: 290].</label>
+            <label><input type="radio" name="q73" value="c"> To specify the Activity to be launched before the test runs <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q73" value="d"> To clean up after the test[cite: 302].</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: c) To specify the Activity to be launched before the test runs</strong><br>
+                [cite_start]පැහැදිලි කිරීම: `@get:Rule` [cite: 287] [cite_start]සමග `ActivityScenarioRule(MainActivity::class.java)` [cite: 288] භාවිතා කරන්නේ, test එක ක්‍රියාත්මක වීමට පෙර `MainActivity` එක ස්වයංක්‍රීයව launch කිරීමටයි.
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">74. Which Kotlin collection type stores elements as unique key-value pairs? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q74" value="a"> List [cite: 3375]</label>
+            [cite_start]<label><input type="radio" name="q74" value="b"> Set [cite: 3376]</label>
+            <label><input type="radio" name="q74" value="c"> Map <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q74" value="d"> Array [cite: 3226]</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: c) Map</strong><br>
+                පැහැදිලි කිරීම: Tutorial 1 ට අනුව, `Map` යනු key-value යුගල ලෙස දත්ත ගබඩා කරන collection වර්ගයකි. [cite_start]Keys unique විය යුතු අතර [cite: 3377][cite_start], එක් key එකකට අදාළව එක් value එකක් පවතී[cite: 3377, 3426].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">75. In Tutorial 1, what is the difference between `mutableListOf()` and `listOf()`? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q75" value="a"> `listOf()` is ordered, `mutableListOf()` is not.</label>
+            <label><input type="radio" name="q75" value="b"> `listOf()` supports read-only functions; `mutableListOf()` supports read and write functions <span class="citation"></span></label>
+            <label><input type="radio" name="q75" value="c"> `listOf()` stores unique elements, `mutableListOf()` allows duplicates.</label>
+            <label><input type="radio" name="q75" value="d"> `listOf()` is for Strings, `mutableListOf()` is for Integers.</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) `listOf()` supports read-only functions; `mutableListOf()` supports read and write functions</strong><br>
+                පැහැදිලි කිරීම: Kotlin collections වර්ග දෙකකි: Immutable (වෙනස් කළ නොහැකි) සහ Mutable (වෙනස් කළ හැකි). [cite_start]`listOf()` මගින් Immutable List එකක් නිර්මාණය කරයි (read-only)[cite: 3380, 3381]. [cite_start]`mutableListOf()` මගින් Mutable List එකක් නිර්මාණය කරයි (read සහ write, එනම් add, remove, update)[cite: 3384, 3385, 3403, 3404].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">76. What is the `when` expression in Kotlin used for? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q76" value="a"> As a replacement for `if-else if` chains <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q76" value="b"> To define a loop that runs a specific number of times [cite: 3318]</label>
+            <label><input type="radio" name="q76" value="c"> To declare a variable.</label>
+            <label><input type="radio" name="q76" value="d"> To handle exceptions (try-catch).</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: a) As a replacement for `if-else if` chains</strong><br>
+                [cite_start]පැහැදිලි කිරීම: Kotlin හි `when` expression එක, වෙනත් භාෂාවල `switch` statement එකට සමාන වන අතර, සංකීර්ණ `if-else if` දාමයන් (chains) වෙනුවට භාවිතා කළ හැකි පිරිසිදු (cleaner) ක්‍රමයකි[cite: 3311].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">77. In Kotlin (Tutorial 1), what is the difference between `1..10` and `1 until 10` in a `for` loop? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q77" value="a"> `1..10` includes 1 to 10; `1 until 10` includes 1 to 9 <span class="citation"></span></label>
+            <label><input type="radio" name="q77" value="b"> `1..10` includes 1 to 9; `1 until 10` includes 1 to 10.</label>
+            <label><input type="radio" name="q77" value="c"> `1..10` counts backwards; `1 until 10` counts forwards.</label>
+            <label><input type="radio" name="q77" value="d"> There is no difference.</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: a) `1..10` includes 1 to 10; `1 until 10` includes 1 to 9</strong><br>
+                [cite_start]පැහැදිලි කිරීම: `..` (rangeTo) operator එක inclusive වේ, එනම් `for (i in 1..10)` යනු 1 සිට 10 දක්වා (10 ද ඇතුළුව) වේ[cite: 3319, 3322]. [cite_start]`until` operator එක exclusive වේ, එනම් `for (i in 1 until 10)` යනු 1 සිට 9 දක්වා (10 හැර) වේ[cite: 3331, 3333].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">78. What does "Null Safety" in Kotlin mean? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q78" value="a"> Variables can store null values by default.</label>
+            <label><input type="radio" name="q78" value="b"> Variables cannot hold null values by default <span class="citation"></span></label>
+            <label><input type="radio" name="q78" value="c"> All variables must be initialized with null.</label>
+            <label><input type="radio" name="q78" value="d"> It automatically handles all `NullPointerException` errors at runtime.</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) Variables cannot hold null values by default</strong><br>
+                පැහැදිලි කිරීම: Kotlin හි Null Safety පද්ධතිය `NullPointerException` (NPE) වළක්වා ගැනීමට උපකාරී වේ. [cite_start]පෙරනිමියෙන් (by default), විචල්‍යයන්ට `null` අගයන් දැරිය නොහැක[cite: 1186]. [cite_start]විචල්‍යයකට `null` අගයක් දැරීමට ඉඩ දීමට නම්, එහි type එකට `?` සලකුණ එක් කළ යුතුය (උදා: `String?`)[cite: 1188, 1189].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">79. Why did Google choose Kotlin as its preferred language for Android app development? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q79" value="a"> It is older and more stable than Java.</label>
+            <label><input type="radio" name="q79" value="b"> It is developed by Microsoft.</label>
+            <label><input type="radio" name="q79" value="c"> It is 100% interoperable with Java and helps write safer, more concise code <span class="citation"></span></label>
+            <label><input type="radio" name="q79" value="d"> It compiles directly to native machine code, bypassing the JVM.</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: c) It is 100% interoperable with Java and helps write safer, more concise code</strong><br>
+                [cite_start]පැහැදිලි කිරීම: Google, Kotlin-first ප්‍රතිපත්තියක් අනුගමනය කිරීමට හේතු කිහිපයක් දේශන 1 හි දක්වා ඇත: 1. **Expressive and concise** (අඩු කේත ප්‍රමාණයකින් වැඩි කාර්යයක් කිරීම) [cite: 1139][cite_start], 2. **Safer code** (NPE වැනි දෝෂ අවම කිරීම) [cite: 1141][cite_start], 3. **Interoperable** (Java සමග 100% ක් අනුකූල වීම)[cite: 1143].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">80. What is the Android "Application Framework" layer in the Android Architecture? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q80" value="a"> The base layer with Linux Kernel and drivers[cite: 1901, 1915].</label>
+            [cite_start]<label><input type="radio" name="q80" value="b"> The layer containing native C/C++ libraries[cite: 1883, 1927].</label>
+            <label><input type="radio" name="q80" value="c"> The layer that provides high-level services like Activity Manager and Content Providers <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q80" value="d"> The layer where user-installed applications run[cite: 1877, 1957].</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: c) The layer that provides high-level services like Activity Manager and Content Providers</strong><br>
+                [cite_start]පැහැදිලි කිරීම: දේශන 4 ට අනුව, Android ගෘහ නිර්මාණ ශිල්පයේ (Architecture) `Application Framework` layer එක [cite: 1878] [cite_start]මගින් යෙදුම් සඳහා ඉහළ-මට්ටමේ (higher-level) සේවාවන් Java classes ලෙස සපයයි[cite: 1944]. [cite_start]Activity Manager [cite: 1947][cite_start], Content Providers [cite: 1948][cite_start], Resource Manager [cite: 1949] වැනි ප්‍රධාන සේවා ഇതി ඇතුළත් වේ.
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">81. What was the main difference between Dalvik Virtual Machine (DVM) and Android Runtime (ART)? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q81" value="a"> DVM used Ahead-of-Time (AOT) compilation, ART uses Just-in-Time (JIT)[cite: 3771, 3773].</label>
+            <label><input type="radio" name="q81" value="b"> DVM used Just-in-Time (JIT) compilation; ART uses Ahead-of-Time (AOT) <span class="citation"></span></label>
+            <label><input type="radio" name="q81" value="c"> DVM was for Kotlin, ART is for Java.</label>
+            [cite_start]<label><input type="radio" name="q81" value="d"> DVM required more storage space than ART[cite: 3781].</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) DVM used Just-in-Time (JIT) compilation; ART uses Ahead-of-Time (AOT)</strong><br>
+                පැහැදිලි කිරීම: දේශන 5 ට අනුව, ප්‍රධාන වෙනස සම්පාදන (compilation) ක්‍රමයයි. [cite_start]Dalvik (DVM) මගින් JIT (Just-in-Time) compilation භාවිතා කළේය (run time හිදී code compile කිරීම)[cite: 3771]. [cite_start]Android 5.0 (Lollipop) සිට හඳුන්වා දුන් ART (Android Runtime) [cite: 3772] [cite_start]මගින් AOT (Ahead-of-Time) compilation භාවිතා කරයි (app install කරන විටම code compile කිරීම)[cite: 3773, 3779].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">82. In the Android project structure, what is the `res/layout` directory used for? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q82" value="a"> Storing Java/Kotlin source code[cite: 2071].</label>
+            [cite_start]<label><input type="radio" name="q82" value="b"> Storing launcher icons[cite: 2090].</label>
+            <label><input type="radio" name="q82" value="c"> Storing XML files that define the user interface <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q82" value="d"> Storing string and color values[cite: 2091].</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: c) Storing XML files that define the user interface</strong><br>
+                [cite_start]පැහැදිලි කිරීම: දේශන 4 ට අනුව, `res/layout` directory එක [cite: 2007] [cite_start]භාවිතා කරන්නේ යෙදුමේ පරිශීලක අතුරුමුහුණත (user interface) අර්ථ දක්වන XML ගොනු ගබඩා කිරීමටයි[cite: 2087, 2088].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">83. What is the `R.java` file in Android? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q83" value="a"> A manually written file to store project requirements.</label>
+            <label><input type="radio" name="q83" value="b"> An auto-generated file that contains resource IDs for all resources in the `res/` directory <span class="citation"></span></label>
+            <label><input type="radio" name="q83" value="c"> The main configuration file, similar to `AndroidManifest.xml`.</label>
+            <label><input type="radio" name="q83" value="d"> A file for writing Robolectric tests.</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) An auto-generated file that contains resource IDs for all resources in the `res/` directory</strong><br>
+                [cite_start]පැහැදිලි කිරීම: `R.java` යනු AAPT (Android Asset Packaging Tool) [cite: 2101] මගින් ස්වයංක්‍රීයව ජනනය (auto-generated) කරන ගොනුවකි. [cite_start]`res/` directory එකේ ඇති සියලුම resources (layouts, strings, drawables, etc.) සඳහා අද්විතීය resource IDs මෙහි අඩංගු වේ[cite: 2099, 2100].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">84. Which development approach builds separate apps for each platform (e.g., Android, iOS) using platform-specific tools? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q84" value="a"> Native Apps <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q84" value="b"> Hybrid Apps [cite: 2701]</label>
+            [cite_start]<label><input type="radio" name="q84" value="c"> Cross-platform Apps [cite: 2719]</label>
+            [cite_start]<label><input type="radio" name="q84" value="d"> Web Apps [cite: 2464]</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: a) Native Apps</strong><br>
+                [cite_start]පැහැදිලි කිරීම: දේශන 2 ට අනුව, Native Mobile App යනු අදාළ platform එකට (Android, iOS වැනි) විශේෂිත වූ development tools (උදා: Android සඳහා Android Studio [cite: 1086][cite_start], iOS සඳහා Xcode [cite: 1088][cite_start]) භාවිතයෙන් ගොඩනගන යෙදුමකි[cite: 2469, 2470].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">85. What is a key *disadvantage* of Cross-platform development? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q85" value="a"> Code reuse [cite: 2751]</label>
+            [cite_start]<label><input type="radio" name="q85" value="b"> Quicker development time [cite: 2753]</label>
+            <label><input type="radio" name="q85" value="c"> Limited access to OS features and potential for poor user experience <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q85" value="d"> Cost control [cite: 2752]</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: c) Limited access to OS features and potential for poor user experience</strong><br>
+                [cite_start]පැහැදිලි කිරීම: Cross-platform development වල වාසි (code reuse, වේගය) තිබුණත්, දේශන 2 හි අවාසි ලෙස දක්වා ඇත්තේ: OS features වෙත ඇති සීමිත ප්‍රවේශය (Limited access to OS features) [cite: 2764, 2777] [cite_start]සහ සමහර විට ඇතිවිය හැකි දුර්වල පරිශීලක අත්දැකීමයි (Poor user experience)[cite: 2766, 2777].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">86. What is the key feature of a `MutableCollection` in Kotlin (e.g., `mutableListOf`)? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q86" value="a"> It only supports read-only functionalities[cite: 3380].</label>
+            <label><input type="radio" name="q86" value="b"> It supports both read and write functionalities (adding, removing, updating) <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q86" value="c"> It can only store unique elements[cite: 3376].</label>
+            [cite_start]<label><input type="radio" name="q86" value="d"> It stores data as key-value pairs[cite: 3377].</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) It supports both read and write functionalities (adding, removing, updating)</strong><br>
+                [cite_start]පැහැදිලි කිරීම: Tutorial 1 ට අනුව, `MutableCollection` (උදා: `mutableListOf`, `mutableSetOf`, `mutableMapOf`) මගින් read සහ write (එකතු කිරීම, ඉවත් කිරීම, යාවත්කාලීන කිරීම) යන ක්‍රියාකාරකම් දෙකටම සහය දක්වයි[cite: 3384, 3403, 3404]. [cite_start]`ImmutableCollection` (`listOf`) read-only පමණි[cite: 3380].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">87. In Kotlin OOP (Tutorial 2), what is an `interface` used for? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q87" value="a"> To create objects directly.</label>
+            [cite_start]<label><input type="radio" name="q87" value="b"> To inherit properties from a superclass[cite: 39].</label>
+            <label><input type="radio" name="q87" value="c"> To define a set of properties and methods that a class must implement <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q87" value="d"> To initialize properties in the class header[cite: 29].</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: c) To define a set of properties and methods that a class must implement</strong><br>
+                [cite_start]පැහැදිලි කිරීම: `interface` එකක් මගින් යම් class එකක් විසින් අනුගමනය කළ යුතු (must follow and implement) properties සහ methods සමූහයක් (a set) අර්ථ දැක්විය හැක[cite: 59]. [cite_start]උදාහරණයක් ලෙස `Vehicle` interface එක `start()` සහ `stop()` methods අර්ථ දැක්විය හැක[cite: 61, 62, 63].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">88. What is the purpose of the `override` keyword in Kotlin? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q88" value="a"> To make a class inheritable[cite: 44].</label>
+            <label><input type="radio" name="q88" value="b"> To indicate that a subclass is implementing a method defined in its superclass or interface <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q88" value="c"> To create a primary constructor[cite: 29].</label>
+            <label><input type="radio" name="q88" value="d"> To declare a variable that cannot be changed.</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) To indicate that a subclass is implementing a method defined in its superclass or interface</strong><br>
+                [cite_start]පැහැදිලි කිරීම: `override` keyword එක භාවිතා කරන්නේ, subclass එකක් විසින් அதன் superclass එකෙන් හෝ implement කරන interface එකකින් [cite: 65] [cite_start]එන method එකක් (උදා: `start()`, `stop()`) නැවත අර්ථ දැක්වීම (implement කිරීම) සඳහාය[cite: 66, 70].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">89. According to Lecture 1, what is one of the main reasons for mobile app failures? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q89" value="a"> Using Kotlin instead of Java[cite: 1102].</label>
+            <label><input type="radio" name="q89" value="b"> Not having a market, poor security, or not considering UX/UI <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q89" value="c"> Having too few features[cite: 1081].</label>
+            [cite_start]<label><input type="radio" name="q89" value="d"> Loading too fast[cite: 1054].</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) Not having a market, poor security, or not considering UX/UI</strong><br>
+                [cite_start]පැහැදිලි කිරීම: දේශන 1 හි, ජංගම යෙදුම් අසාර්ථක වීමට හේතු ලෙස කිහිපයක් දක්වා ඇත: යෙදුමට වෙළඳපොළක් නොමැති වීම (doesn't have a market) [cite: 1074][cite_start], ප්‍රමාණවත් ආරක්ෂාවක් නොමැති වීම (inadequate security) [cite: 1076][cite_start], සහ UX/UI (පරිශීලක අත්දැකීම්/අතුරුමුහුණත) නිසි ලෙස නොසැලකීම[cite: 1079].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">90. What is "Type Inference" in Kotlin? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q90" value="a"> All variables must be explicitly declared with a type (e.g., `var count: Int`).</label>
+            <label><input type="radio" name="q90" value="b"> The compiler can automatically infer the type based on the assigned value <span class="citation"></span></label>
+            <label><input type="radio" name="q90" value="c"> It allows a variable to change its type (e.g., from Int to String).</label>
+            [cite_start]<label><input type="radio" name="q90" value="d"> It is related to null safety[cite: 1181].</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) The compiler can automatically infer the type based on the assigned value</strong><br>
+                [cite_start]පැහැදිලි කිරීම: දේශන 1 ට අනුව, Type Inference යනු Kotlin compiler එකට, විචල්‍යයකට පවරන ලද අගය (assigned value) මත පදනම්ව එහි දත්ත වර්ගය (type) ස්වයංක්‍රීයව අනුමාන කිරීමට (infer) ඇති හැකියාවයි[cite: 1174]. [cite_start]උදාහරණයක් ලෙස, `val age = 50` ලෙස ලිවූ විට, compiler එක `age` යනු `Int` වර්ගයේ බව අනුමාන කරයි[cite: 1176].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">91. In Tutorial 10 (Music Player), how does the `MainActivity` communicate with the `MusicPlayerService` after binding? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q91" value="a"> By sending Broadcast Intents.</label>
+            <label><input type="radio" name="q91" value="b"> By using a `ServiceConnection` to get a `Binder` instance and calling service methods directly <span class="citation"></span></label>
+            <label><input type="radio" name="q91" value="c"> By using a shared ViewModel.</label>
+            <label><input type="radio" name="q91" value="d"> By writing to a shared preference file.</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) By using a `ServiceConnection` to get a `Binder` instance and calling service methods directly</strong><br>
+                [cite_start]පැහැදිලි කිරීම: Tutorial 10 හි, `MainActivity` එක `ServiceConnection` object එකක් නිර්මාණය කරයි[cite: 5267]. [cite_start]`onServiceConnected` callback එකේදී [cite: 5268][cite_start], service එකෙන් ලැබෙන `Binder` (LocalBinder) [cite: 5269, 5284] [cite_start]හරහා `MusicPlayerService` හි instance එක ලබා ගනී[cite: 5270]. [cite_start]ඉන්පසු, `musicPlayerService.play()` [cite: 5289] [cite_start]හෝ `musicPlayerService.skipTrack()` [cite: 5298] වැනි service එකේ methods සෘජුවම (directly) call කරයි.
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">92. What is the purpose of `finish()` method when called in an Activity (e.g., in Tutorial 4 after starting a new activity)? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q92" value="a"> To finish the *new* activity that was just started.</label>
+            <label><input type="radio" name="q92" value="b"> To stop the application completely.</label>
+            <label><input type="radio" name="q92" value="c"> To close the current activity and remove it from the back stack <span class="citation"></span></label>
+            <label><input type="radio" name="q92" value="d"> To pause the current activity.</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: c) To close the current activity and remove it from the back stack</strong><br>
+                [cite_start]පැහැදිලි කිරීම: Tutorial 4 හි, `DisplayActivity` වෙත ගිය පසු `MainActivity` එකේ [cite: 4654] [cite_start]`finish()` [cite: 4655] call කරයි. මෙයින් අදහස් වන්නේ වත්මන් Activity (MainActivity) එක වසා දමා, එය back stack එකෙන් ඉවත් කිරීමයි. එවිට පරිශීලකයා `DisplayActivity` එකේ සිට 'back' බටනය එබූ විට, නැවත `MainActivity` වෙත නොගොස් යෙදුමෙන් පිටවේ.
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">93. What is "Firebase" according to Lecture 6? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q93" value="a"> A type of SQLite database[cite: 2342].</label>
+            <label><input type="radio" name="q93" value="b"> A comprehensive mobile development platform from Google <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q93" value="c"> An Android testing framework[cite: 3639].</label>
+            <label><input type="radio" name="q93" value="d"> A UI design tool.</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: b) A comprehensive mobile development platform from Google</strong><br>
+                [cite_start]පැහැදිලි කිරීම: දේශන 6 ට අනුව, Firebase යනු Android සංවර්ධකයින් සඳහා උසස් තත්ත්වයේ යෙදුම් ගොඩනැගීමට අවශ්‍ය මෙවලම් සහ සේවා (tools and services) සපයන පුළුල් ජංගම සංවර්ධන වේදිකාවකි (comprehensive mobile development platform)[cite: 2401].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">94. Which Firebase service provides user authentication using email, social media, or phone numbers? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q94" value="a"> Firebase Realtime Database [cite: 2403]</label>
+            [cite_start]<label><input type="radio" name="q94" value="b"> Firebase Cloud Messaging (FCM) [cite: 2407]</label>
+            <label><input type="radio" name="q94" value="c"> Firebase Authentication <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q94" value="d"> Firebase Analytics [cite: 2415]</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: c) Firebase Authentication</strong><br>
+                [cite_start]පැහැදිලි කිරීම: `Firebase Authentication` සේවාව මගින් පරිශීලකයින්ට email/password, social media accounts, හෝ දුරකථන අංක [cite: 2405] වැනි ක්‍රම භාවිතා කර යෙදුමට ඇතුළත් වීමට (authenticate) සරල ක්‍රමයක් සපයයි.
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">95. What is the `res/raw` directory used for (as seen in Tutorial 10)? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q95" value="a"> To store raw (uncompiled) asset files like audio or video <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q95" value="b"> To store XML layout files[cite: 5245].</label>
+            [cite_start]<label><input type="radio" name="q95" value="c"> To store launcher icons[cite: 5247].</label>
+            <label><input type="radio" name="q95" value="d"> To store Kotlin class files.</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: a) To store raw (uncompiled) asset files like audio or video</strong><br>
+                [cite_start]පැහැදිලි කිරීම: `res/raw` directory එක [cite: 5239, 5248] [cite_start]භාවිතා කරන්නේ audio (mp3 [cite: 5249]), video, හෝ වෙනත් raw asset files ඒවායේ මුල් (uncompiled) ආකාරයෙන්ම ගබඩා කිරීමටයි. [cite_start]Tutorial 10 හි සංගීත tracks (`track1.mp3`, `track2.mp3`) ගබඩා කිරීමට මෙය භාවිතා කරන ලදී[cite: 5168, 5249, 5250, 5251].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">96. Which type of mobile testing checks if the application is working according to the requirements and business rules? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q96" value="a"> Functional Testing <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q96" value="b"> UI Testing [cite: 3532]</label>
+            [cite_start]<label><input type="radio" name="q96" value="c"> Compatibility Testing [cite: 3550]</label>
+            [cite_start]<label><input type="radio" name="q96" value="d"> Performance Testing [cite: 3586]</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: a) Functional Testing</strong><br>
+                [cite_start]පැහැදිලි කිරීම: දේශන 8 ට අනුව, Functional Testing මගින් යෙදුම අදාළ අවශ්‍යතා (requirements) සහ ව්‍යාපාරික නීති (business rules) අනුව ක්‍රියා කරන්නේ දැයි පරීක්ෂා කරයි[cite: 3520, 3521].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">97. What is "Compatibility Testing" used for in mobile app testing? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q97" value="a"> To check the app's performance under heavy load[cite: 3586].</label>
+            [cite_start]<label><input type="radio" name="q97" value="b"> To check the app's security against attacks[cite: 3605].</label>
+            <label><input type="radio" name="q97" value="c"> To ensure the app works correctly across different devices, screen sizes, and OS versions <span class="citation"></span></label>
+            [cite_start]<label><input type="radio" name="q97" value="d"> To check if all buttons and text are visible[cite: 3537].</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: c) To ensure the app works correctly across different devices, screen sizes, and OS versions</strong><br>
+                [cite_start]පැහැදිලි කිරීම: Compatibility Testing සිදු කරන්නේ, විවිධ උපාංග (devices), විවිධ තිර ප්‍රමාණ (size, resolution), සහ විවිධ OS සංස්කරණ (version) මත යෙදුම නිසියාකාරව ක්‍රියා කරන්නේ දැයි තහවුරු කර ගැනීමටයි[cite: 3551].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">98. What is the purpose of the `raw` directory in the `res` folder? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q98" value="a"> To store image files (drawables).</label>
+            <label><input type="radio" name="q98" value="b"> To store XML layout files.</label>
+            <label><input type="radio" name="q98" value="c"> To store arbitrary raw files like audio (MP3) or video files <span class="citation"></span></label>
+            <label><input type="radio" name="q98" value="d"> To store string resources.</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: c) To store arbitrary raw files like audio (MP3) or video files</strong><br>
+                [cite_start]පැහැදිලි කිරීම: Tutorial 10 හි `MusicPlayerService` සඳහා MP3 ගොනු (`track1.mp3`, `track2.mp3`) [cite: 5249, 5250] [cite_start]ගබඩා කිරීමට `res/raw` [cite: 5239, 5248] directory එක භාවිතා කරන ලදී. පද්ධතිය විසින් compile නොකළ යුතු raw files මෙහි තැන්පත් කෙරේ.
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">99. Which Android sensor class is used to listen for changes in sensor values? <span class="citation"></span></p>
+        <div class="options">
+            [cite_start]<label><input type="radio" name="q99" value="a"> SensorManager [cite: 1524]</label>
+            [cite_start]<label><input type="radio" name="q99" value="b"> Sensor [cite: 1525]</label>
+            [cite_start]<label><input type="radio" name="q99" value="c"> SensorEvent [cite: 1526]</label>
+            <label><input type="radio" name="q99" value="d"> SensorEventListener <span class="citation"></span></label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: d) SensorEventListener</strong><br>
+                [cite_start]පැහැදිලි කිරීම: දේශන 7 ට අනුව, `SensorEventListener` යනු interface එකක් වන අතර, sensor අගයන් (values) හෝ නිරවද්‍යතාවය (accuracy) වෙනස් වන විට notifications (callbacks) ලබා ගැනීමට මෙය භාවිතා කරයි[cite: 1527].
+            </div>
+        </details>
+    </div>
+
+    <div class="mcq-container">
+        <p class="question">100. In Tutorial 5 (Form Validation), how is an error message displayed for an invalid `EditText` (e.g., `edtStudentId`)? <span class="citation"></span></p>
+        <div class="options">
+            <label><input type="radio" name="q100" value="a"> Using a Toast message.</label>
+            [cite_start]<label><input type="radio" name="q100" value="b"> Using an `AlertDialog`[cite: 5424].</label>
+            <label><input type="radio" name="q100" value="c"> By setting the `edtStudentId.error` property <span class="citation"></span></label>
+            <label><input type="radio" name="q100" value="d"> By changing the `TextView` text color to red.</label>
+        </div>
+        <details>
+            <summary>Show Answer & Explanation</summary>
+            <div class="explanation">
+                <strong>පිළිතුර: c) By setting the `edtStudentId.error` property</strong><br>
+                [cite_start]පැහැදිලි කිරීම: Tutorial 5 හි, `edtStudentId` සඳහා validation එක `Invalid` [cite: 5446] [cite_start]හෝ `Empty` [cite: 5448] [cite_start]වූ විට, `edtStudentId.error = studentIdValidation.errorMessage` [cite: 5447, 5449] ලෙස කේතය යොදා ඇත. මෙය `EditText` එක මත සෘජුවම error icon එකක් සහ පණිවිඩයක් පෙන්වයි.
+            </div>
+        </details>
+    </div>
+
+</body>
+</html>
